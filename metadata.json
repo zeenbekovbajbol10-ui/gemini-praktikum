@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Практикум",
+  "description": "Интерактивная образовательная платформа для выполнения практических работ № 8–13 с помощью искусственного интеллекта Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
